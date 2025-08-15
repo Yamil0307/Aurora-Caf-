@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>AuroraCafé</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <div class="logo">
+          <h1>Café Aurora</h1>
+        </div>
+        <div class="navbar">
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-label="Abrir menú"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <nav id="nav-menu" class="menu">
+            <ul>
+              <li><a href="#hero">Inicio</a></li>
+              <li><a href="#menu">Menú</a></li>
+              <li><a href="#galeria">Galería</a></li>
+              <li><a href="#testimonios">Testimonios</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <div id="hero">
+      <div class="container">
+        <div class="texto">
+          <h2>Bienvenido a AuroraCafé</h2>
+          <p>Donde cada taza cuenta una historia unica</p>
+          <a href="#menu"><button>Ver Menú</button></a>
+        </div>
+        <div class="hero-img"></div>
+      </div>
+    </div>
+
+    <div id="nuestra-historia">
+      <div class="container">
+        <div class="texto">
+          <h2>Nuestra Historia</h2>
+          <p>
+            Desde 2015, Café Aurora ha sido el corazón de nuestra comunidad.
+            Seleccionamos los mejores granos de café de origen único y los
+            tostamos artesanalmente para ofrecerte una experiencia inolvidable
+            en cada sorbo. Nuestro compromiso es crear un espacio acogedor donde
+            puedas disfrutar del mejor café mientras compartes momentos
+            especiales.
+          </p>
+        </div>
+        <div class="historia-img"></div>
+      </div>
+    </div>
+
+    <div id="menu">
+      <div class="container">
+        <h2>Nestro Menú</h2>
+
+        <div class="menu-filters" role="tablist" aria-label="Filtrar menú">
+          <button
+            class="filter-btn active"
+            data-filter="all"
+            aria-pressed="true"
+          >
+            Todos
+          </button>
+          <button class="filter-btn" data-filter="Cafes">Cafés</button>
+          <button class="filter-btn" data-filter="Postres">Postres</button>
+          <button class="filter-btn" data-filter="Desayunos">Desayunos</button>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card" data-category="Cafes" aria-hidden="false">
+            <img src="media/cappuccino.png" alt="Cappuccino" />
+            <div class="card-body">
+              <h3>Cappuccino</h3>
+              <p>Espresso con leche vaporizada y espuma cremosa.</p>
+              <div class="price">€3.50</div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="Cafes" aria-hidden="false">
+            <img src="media/iced-coffee.png" alt="Iced Coffee" />
+            <div class="card-body">
+              <h3>Café Frío</h3>
+              <p>Café infusionado en frío con toque de vainilla.</p>
+              <div class="price">€3.80</div>
+            </div>
+          </article>
+
+          <article
+            class="menu-card"
+            data-category="Postres"
+            aria-hidden="false"
+          >
+            <img src="media/brownie.png" alt="Brownie" />
+            <div class="card-body">
+              <h3>Brownie</h3>
+              <p>Brownie de chocolate con nueces y corazón húmedo.</p>
+              <div class="price">€2.90</div>
+            </div>
+          </article>
+
+          <article
+            class="menu-card"
+            data-category="Postres"
+            aria-hidden="false"
+          >
+            <img src="media/tiramisu.png" alt="Tiramisú" />
+            <div class="card-body">
+              <h3>Tiramisú</h3>
+              <p>Clásico italiano con mascarpone y espresso.</p>
+              <div class="price">€3.20</div>
+            </div>
+          </article>
+
+          <article
+            class="menu-card"
+            data-category="Desayunos"
+            aria-hidden="false"
+          >
+            <img src="media/avocado-toast.png" alt="Avocado Toast" />
+            <div class="card-body">
+              <h3>Tostada de Aguacate</h3>
+              <p>Pan artesanal, aguacate, chia y limón.</p>
+              <div class="price">€4.50</div>
+            </div>
+          </article>
+
+          <article
+            class="menu-card"
+            data-category="Desayunos"
+            aria-hidden="false"
+          >
+            <img src="media/croissant.png" alt="Croissant" />
+            <div class="card-body">
+              <h3>Cruasán</h3>
+              <p>Cruasán hojaldrado recién horneado.</p>
+              <div class="price">€2.20</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div id="galeria">
+      <div class="container">
+        <h2>Galería</h2>
+        <div class="galeria-container">
+          <div class="galeria-item">
+            <img src="media/cozy-corner.png" alt="Rincón acogedor" />
+          </div>
+          <div class="galeria-item">
+            <img
+              src="media/barista-working.png"
+              alt="Barista preparando café"
+            />
+          </div>
+          <div class="galeria-item">
+            <img src="media/outdoor-terrace.png" alt="Terraza exterior" />
+          </div>
+          <div class="galeria-item">
+            <img src="media/pastry-display.png" alt="Vitrina de pasteles" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="testimonios">
+      <div class="container">
+        <h2>Testimonios</h2>
+        <div
+          class="carousel"
+          id="testimonial-carousel"
+          aria-roledescription="carousel"
+        >
+          <button class="carousel-prev" aria-label="Anterior">‹</button>
+          <ul class="carousel-track">
+            <li class="carousel-item" data-index="0" aria-hidden="false">
+              <img src="media/barista-working.png" alt="Cliente 1" />
+              <blockquote>
+                <p>
+                  El mejor café de la ciudad, atención increíble y sabores
+                  memorables.
+                </p>
+                <footer>
+                  <strong>María López</strong>, <span>Arquitecta</span>
+                </footer>
+              </blockquote>
+            </li>
+            <li class="carousel-item" data-index="1" aria-hidden="true">
+              <img src="media/cozy-corner.png" alt="Cliente 2" />
+              <blockquote>
+                <p>
+                  Un rincón perfecto para trabajar y relajarse — siempre vuelvo.
+                </p>
+                <footer>
+                  <strong>Carlos Díaz</strong>, <span>Freelancer</span>
+                </footer>
+              </blockquote>
+            </li>
+            <li class="carousel-item" data-index="2" aria-hidden="true">
+              <img src="media/pastry-display.png" alt="Cliente 3" />
+              <blockquote>
+                <p>Los postres son exquisitos y el ambiente muy acogedor.</p>
+                <footer><strong>Ana Ruiz</strong>, <span>Chef</span></footer>
+              </blockquote>
+            </li>
+          </ul>
+          <button class="carousel-next" aria-label="Siguiente">›</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="contacto">
+      <div class="container">
+        <div class="info">
+          <h2>Contáctanos</h2>
+          <div>
+            <h3>Dirección</h3>
+            <p>
+              Calle Principal 123, <br />
+              Madrid, España
+            </p>
+          </div>
+          <div>
+            <h3>Teléfono</h3>
+            <p>+34 123 456 789</p>
+          </div>
+          <div>
+            <h3>Horarios</h3>
+            <p>
+              Lunes a Viernes: 8:00 AM - 8:00 PM <br />
+              Sábado y Domingo: 9:00 AM - 9:00 PM
+            </p>
+          </div>
+        </div>
+        <div class="formulario">
+          <h2>Envíanos un mensaje</h2>
+          <form action="">
+            <input type="text" placeholder="Tu nombre" />
+            <input type="email" placeholder="Tu correo electrónico" />
+            <textarea placeholder="Tu mensaje"></textarea>
+            <button type="submit">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <div class="info">
+          <h3>Café Aurora</h3>
+          <p>Creando momentos especiales desde 2015</p>
+        </div>
+        <div class="enlaces">
+          <h3>Enlaces Rápidos</h3>
+          <a href="#hero">Inicio</a>
+          <a href="#menu">Menú</a>
+          <a href="#galeria">Galería</a>
+          <a href="#testimonios">Testimonios</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+        <div class="redes">
+          <h3>Siguenos en</h3>
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+        </div>
+        <div class="footer-bottom">
+          <p><br />© 2025 Café Aurora. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
